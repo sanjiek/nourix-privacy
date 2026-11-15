@@ -57,7 +57,7 @@
   <div class="container">
     <header>
       <div class="logo">Nourix<span> · Privacy Policy</span></div>
-      <p>Last updated: October 19, 2026 &nbsp;·&nbsp; Effective immediately</p>
+      <p>Last updated: November 15, 2026 &nbsp;·&nbsp; Effective immediately</p>
     </header>
 
     <div class="highlight">
@@ -69,9 +69,11 @@
     <ul>
       <li><strong>Account data</strong> — your name and email address via Google Sign-In, Sign in with Apple or email login (Firebase Authentication). If you use Sign in with Apple's "Hide My Email", we only receive the relay address.</li>
       <li><strong>Nutrition & food logs</strong> — meals, calories, and macros you log manually or via AI scan.</li>
-      <li><strong>Body metrics</strong> — height, weight, age, and activity level you enter for calorie goal calculations.</li>
+      <li><strong>Body metrics</strong> — height, weight, age, and activity level you enter for calorie goal calculations, and the weigh-ins you log to see your weight trend.</li>
       <li><strong>Health & fitness data (Android only)</strong> — steps, active calories, and exercise sessions read from Health Connect, only if you grant permission. The iOS app does not access Apple Health (HealthKit).</li>
       <li><strong>Meal photos & descriptions</strong> — images or text you submit to the AI scan / describe features. The app asks for your permission before the first time anything is sent. Only the submitted photo or text is sent to OpenAI's API for analysis — not your name, email or other logs — and we do not store it on our servers.</li>
+      <li><strong>Squads (only if you use them)</strong> — the nickname and avatar colour you choose, the squads you start or join, your daily check-in status, and the meals and photos you choose to post to a squad. See section 4.</li>
+      <li><strong>Reports and blocks</strong> — if you report content or block someone in a squad, we keep the report (who reported what, and why) and your list of blocked people.</li>
       <li><strong>Subscription data</strong> — purchase and subscription status managed by the Apple App Store or Google Play Billing, and RevenueCat. We do not store payment card details.</li>
       <li><strong>Device information</strong> — basic app diagnostics (crash logs, performance data) via Firebase.</li>
       <li><strong>App usage (analytics)</strong> — anonymous usage events via Google Analytics for Firebase, such as which screens are opened, when a meal is logged and by which method (photo, description or manual), and subscription events. Events are linked to a random app instance ID and your Firebase user ID — never your food names, photos, email or body measurements. We do not use the advertising ID and do not use analytics for advertising.</li>
@@ -84,61 +86,35 @@
       <li>To power the AI meal scan and describe features via OpenAI's API.</li>
       <li>To manage your Premium subscription status.</li>
       <li>To send meal reminder notifications (only if you enable them).</li>
+      <li>To show your check-ins, and the meals you choose to post, to the members of squads you join.</li>
+      <li>To review reports and keep squads safe.</li>
       <li>To improve app stability and performance.</li>
       <li>To understand how the app is used (e.g. which features are popular) so we can improve it.</li>
     </ul>
     <p>We do not use your data for advertising, and we do not sell your data to third parties.</p>
 
     <h2>3. Data Storage & Security</h2>
-    <p>Your food logs, goals, and profile are stored in Google Cloud Firestore under your unique Firebase user ID. Only you can access your own data. All data is transmitted over encrypted HTTPS connections.</p>
+    <p>Your food logs, goals, and profile are stored in Google Cloud Firestore under your unique Firebase user ID. Only you can access your own data, except what you choose to share in a squad (section 4), which only that squad's members can see. All data is transmitted over encrypted HTTPS connections.</p>
     <p>Meal photos sent to the AI scan feature are transmitted directly to OpenAI's API and are subject to <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>. We do not retain these images on our servers.</p>
+    <p>The meal photos in your own log are stored only on your phone. A photo is uploaded to our servers (Firebase Cloud Storage) only when you choose to post it to a squad.</p>
 
-    <h2>4. Health Data (Android)</h2>
+    <h2>4. Squads (Sharing With Friends)</h2>
+    <p>Squads are optional groups of up to 20 people who track together. Nothing is shared unless you start or join a squad. Inside a squad:</p>
+    <ul>
+      <li><strong>Always visible to squad members</strong> — your nickname, avatar colour, the date you joined, and whether you logged a meal each day and were within your own calorie goal (for example "checked in · on target"). Your actual calories are not shown at this level.</li>
+      <li><strong>Only if you choose "Every meal" for that squad</strong> — your daily calories and goal, and the meals you choose to post (meal type, food names and calories). You decide each time whether to post a meal and whether to include its photo.</li>
+      <li><strong>Never shared</strong> — your weight, height, age, other profile details, email address, and any photo you did not choose to post.</li>
+    </ul>
+    <p>Squad data is visible only to the current members of that squad. Photos posted to a squad are stored in Firebase Cloud Storage and <strong>deleted automatically 30 days after posting</strong>; the text of the post remains until it is deleted. Members can react to posts.</p>
+    <p><strong>Safety.</strong> You can report a squad, a member or a post, and block a member so you no longer see their check-ins or posts. Reports are reviewed within 24 hours, and content that breaks our rules is removed. A squad owner can remove members.</p>
+    <p><strong>Leaving.</strong> When you leave a squad, or delete your account, your posts, photos and check-ins in that squad are deleted.</p>
+
+    <h2>5. Health Data (Android)</h2>
     <p>On Android, Nourix can read steps, active calories, and exercise sessions from Health Connect. This data is used solely to display your activity summary and estimate calories burned. We do not share health data with any third party. Health data is not used for advertising.</p>
     <p>You can revoke Health Connect access at any time from your device's Health Connect settings.</p>
 
-    <h2>5. Third-Party Services</h2>
+    <h2>6. Third-Party Services</h2>
     <p>Nourix uses the following third-party services, each with their own privacy policies:</p>
     <ul>
-      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase (Google)</a> — authentication, database, crash reporting and usage analytics (Google Analytics for Firebase).</li>
-      <li><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI</a> — AI meal analysis (photos and text descriptions).</li>
-      <li><a href="https://www.revenuecat.com/privacy" target="_blank">RevenueCat</a> — subscription management.</li>
-      <li><a href="https://www.apple.com/legal/privacy/" target="_blank">Apple App Store</a> / <a href="https://play.google.com/about/play-terms/" target="_blank">Google Play Billing</a> — payment processing.</li>
-    </ul>
-
-    <h2>6. Subscriptions & Payments</h2>
-    <p>Nourix offers optional auto-renewing Premium subscriptions. On iPhone and iPad, payment is processed by Apple and charged to your Apple ID; on Android, by Google Play. We never see or store your payment card information.</p>
-    <p><strong>iOS:</strong> manage or cancel in Settings → your name → Subscriptions. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>.<br>
-    <strong>Android:</strong> manage or cancel via Google Play → Payments &amp; subscriptions → Subscriptions. For refunds, contact <a href="https://support.google.com/googleplay" target="_blank">Google Play support</a>.</p>
-
-    <h2>7. Data Retention</h2>
-    <p>Your data is retained as long as your account is active. If you delete your account or request data deletion, all your food logs, profile data, and account information will be permanently removed from our servers within 30 days.</p>
-
-    <h2>8. Children's Privacy</h2>
-    <p>Nourix is not directed at children under the age of 13. We do not knowingly collect personal data from children. If you believe a child has provided us with personal data, please contact us and we will delete it promptly.</p>
-
-    <h2>9. Your Rights</h2>
-    <p>You have the right to:</p>
-    <ul>
-      <li>Access the data we hold about you.</li>
-      <li>Request correction of inaccurate data.</li>
-      <li>Request deletion of your data.</li>
-      <li>Withdraw consent for Health Connect access at any time.</li>
-    </ul>
-    <p>To exercise these rights, contact us at the email below.</p>
-
-    <h2>10. Changes to This Policy</h2>
-    <p>We may update this policy from time to time. Significant changes will be communicated via an in-app notice. Continued use of Nourix after changes constitutes acceptance of the updated policy.</p>
-
-    <h2>11. Contact Us</h2>
-    <p>If you have questions about this privacy policy or your data, contact us at:</p>
-    <div class="highlight">
-      <p>📧 <a href="mailto:jieksan1996@gmail.com">jieksan1996@gmail.com</a></p>
-    </div>
-
-    <footer>
-      © 2026 Nourix. All rights reserved.
-    </footer>
-  </div>
-</body>
-</html>
+      <li><a href="https://firebase.google.com/support/privacy" target="_blank">Firebase (Google)</a> — authentication, database, photo storage for squads (Cloud Storage), crash reporting and usage analytics (Google Analytics for Firebase).</li>
+      <li><a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI</a> — AI meal analysis (photos and text descript
